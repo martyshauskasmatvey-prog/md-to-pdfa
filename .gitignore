@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+out/
+*.pdf
+*.html
+.DS_Store
+.idea/
+.vscode/

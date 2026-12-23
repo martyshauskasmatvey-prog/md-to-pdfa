@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "md-to-pdfa"
+version = "0.1.0"
+description = "Convert Markdown documents with diagrams, links and custom themes to PDF/A"
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+
+[project.optional-dependencies]
+weasyprint = ["weasyprint>=60"]
+
+[project.scripts]
+md2pdfa = "md2pdfa.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["md2pdfa*"]
